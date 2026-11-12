@@ -1,24 +1,29 @@
-# AI-Powered Cloud Sentinel: Real-Time Log Forensics
+# 🛡️ AI-Cloud-Sentinel-Forensics
 
-An advanced AI-driven cybersecurity tool designed for real-time log analysis and threat hunting. This project utilizes Machine Learning to identify sophisticated attacks like Stealthy Brute Force and Data Exfiltration within system logs.
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=flat-square&logo=python)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+![Security](https://img.shields.io/badge/Focus-Cloud%20Forensics%20%2F%20Threat%20Hunting-red?style=flat-square)
 
-## 🚀 Features
-* **AI Anomaly Detection:** Uses `Isolation Forest` to detect deviations from normal system behavior.
-* **Multi-Vector Analysis:** Monitors login attempts, data transfer volume, and remote connection frequency.
-* **Automated Forensic Reporting:** Identifies and flags suspicious activities with precise timestamps.
-
-## 🛠️ Tech Stack
-* **Language:** Python 3.x
-* **ML Library:** Scikit-learn
-* **Data Handling:** Pandas & NumPy
-
-## 📂 Project Structure
-* `sentinel_ai.py`: The core AI engine and log processing script.
-* `.gitignore`: Configured for Python environments.
-* `LICENSE`: MIT License.
-
-## ⚙️ How It Works
-The system ingests log data and applies unsupervised learning to score each event. Events with an `anomaly_score` of -1 are flagged as high-risk threats that require immediate investigation by a SOC Analyst.
+**An AI-driven cybersecurity tool for real-time cloud log analysis, threat hunting, and anomaly detection.**
 
 ---
-*Developed as part of my Cybersecurity & AI Portfolio.*
+
+## 🎯 Overview
+**AI-Cloud-Sentinel-Forensics** is an intelligent digital forensics and incident response (DFIR) tool tailored for cloud environments. It leverages AI and machine learning algorithms to inspect cloud audit logs, hunt for indicators of compromise (IoCs), detect anomalous API activity, and streamline post-incident forensic investigations.
+
+---
+
+## ✨ Key Features
+- **Cloud Log Forensics:** Parses and correlates complex cloud audit trails and access logs to reconstruct attack timelines.
+- **AI-Powered Threat Hunting:** Detects subtle behavioral anomalies, privilege escalation attempts, and unauthorized resource access.
+- **Real-Time Alerting:** Continuously monitors incoming log streams and flags suspicious cloud events immediately.
+- **Forensic Reporting:** Generates structured, actionable incident reports for rapid security remediation.
+
+---
+
+## ⚙️ Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/houssainjacoum91-hue/AI-Cloud-Sentinel-Forensics.git](https://github.com/houssainjacoum91-hue/AI-Cloud-Sentinel-Forensics.git)
+   cd AI-Cloud-Sentinel-Forensics
